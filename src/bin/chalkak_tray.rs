@@ -401,7 +401,7 @@ impl App {
         let path = output::save_to_dir(image, &self.config.save_dir()?)?;
         output::copy(self.config.copy, image, &path)?;
         if self.config.sound {
-            sound::play_shutter();
+            sound::play_capture();
         }
         if let (Some(tray), Some(name)) = (&self.tray, path.file_name()) {
             let _ = tray.set_tooltip(Some(format!(

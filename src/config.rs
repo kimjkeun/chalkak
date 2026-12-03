@@ -23,7 +23,7 @@ save_dir = ''
 #   "none"  : 올리지 않음
 copy = "image"
 
-# 캡쳐할 때 "찰칵" 효과음을 낼지 (true / false).
+# 캡쳐할 때 효과음을 낼지 (true / false).
 sound = true
 
 # 히스토리 창에 보여 줄 최근 캡쳐 개수 (1~100).

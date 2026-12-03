@@ -1,6 +1,6 @@
 [package]
 name = "chalkak"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Windows용 화면 캡쳐 도구: 영역 캡쳐, 주석, 히스토리, 글자 추출"
 repository = "https://github.com/kimjkeun/chalkak"
